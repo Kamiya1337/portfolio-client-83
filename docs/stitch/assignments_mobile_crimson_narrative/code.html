@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#1d1b16",
+                    "inverse-on-surface": "#f3f0ef",
+                    "error": "#ba1a1a",
+                    "on-surface": "#1c1b1b",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#fcf9f8",
+                    "surface": "#fcf9f8",
+                    "on-secondary-container": "#67645d",
+                    "secondary": "#615e57",
+                    "outline-variant": "#ddc0bc",
+                    "outline": "#8a726e",
+                    "primary-fixed": "#ffdad5",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#e6bcc1",
+                    "on-primary-fixed": "#410001",
+                    "surface-container-low": "#f6f3f2",
+                    "tertiary-container": "#7d5c60",
+                    "tertiary-fixed": "#ffd9dd",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#a13e33",
+                    "on-primary-container": "#ffdad5",
+                    "background": "#fcf9f8",
+                    "secondary-container": "#e7e2d9",
+                    "primary": "#892d23",
+                    "surface-dim": "#dcd9d9",
+                    "inverse-surface": "#313030",
+                    "tertiary": "#634449",
+                    "secondary-fixed-dim": "#cbc6bd",
+                    "inverse-primary": "#ffb4a9",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#494640",
+                    "secondary-fixed": "#e7e2d9",
+                    "on-surface-variant": "#56423f",
+                    "surface-container-high": "#eae7e7",
+                    "on-tertiary-container": "#ffd9dd",
+                    "surface-variant": "#e5e2e1",
+                    "primary-fixed-dim": "#ffb4a9",
+                    "on-primary-fixed-variant": "#81271e",
+                    "primary-container": "#a94438",
+                    "surface-container": "#f0eded",
+                    "on-background": "#1c1b1b",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#2c1419",
+                    "on-tertiary-fixed-variant": "#5d3f43",
+                    "surface-container-highest": "#e5e2e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "unit": "4px",
+                    "margin-desktop": "80px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "headline-md": ["EB Garamond"],
+                    "headline-lg-mobile": ["EB Garamond"],
+                    "headline-lg": ["EB Garamond"],
+                    "headline-display": ["EB Garamond"],
+                    "body-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "headline-display": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #fcf9f8;
+            color: #1c1b1b;
+            -webkit-font-smoothing: antialiased;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-line {
+            height: 1px;
+            background: linear-gradient(to right, #892d23 15%, transparent 100%);
+        }
+        .scroll-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scroll-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- Top Navigation Anchor -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 px-margin-mobile py-4 md:hidden">
+<div class="flex justify-between items-center max-w-full">
+<h1 class="font-headline-md text-headline-md font-medium text-primary">Đinh Thị Thu Hiền</h1>
+<button class="text-primary p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-24 pb-32 px-margin-mobile max-w-full min-h-screen">
+<!-- Header Section -->
+<header class="mb-10">
+<p class="font-label-caps text-label-caps text-primary mb-2">CURRICULUM</p>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface leading-tight">Assignments</h2>
+<div class="editorial-line w-24 mt-4"></div>
+<p class="mt-6 text-on-surface-variant font-body-md">A curated collection of academic research projects and case studies exploring the intersection of digital media and cultural history.</p>
+</header>
+<!-- Search & Filter (Mobile Optimized) -->
+<div class="flex gap-3 mb-8 overflow-x-auto scroll-hide pb-2">
+<span class="inline-flex items-center px-4 py-2 bg-primary text-on-primary rounded-full font-label-caps text-label-caps whitespace-nowrap">All Work</span>
+<span class="inline-flex items-center px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full font-label-caps text-label-caps whitespace-nowrap">Digital Heritage</span>
+<span class="inline-flex items-center px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full font-label-caps text-label-caps whitespace-nowrap">Editorial Design</span>
+<span class="inline-flex items-center px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full font-label-caps text-label-caps whitespace-nowrap">Media Theory</span>
+</div>
+<!-- Assignments Grid (Scrollable List Style) -->
+<div class="flex flex-col gap-8">
+<!-- Case Study Card 01 -->
+<article class="group relative bg-surface border-l-4 border-primary p-6 transition-all active:scale-[0.98]">
+<div class="flex justify-between items-start mb-4">
+<span class="font-headline-md text-headline-md text-outline-variant italic opacity-40">01</span>
+<span class="font-label-caps text-[10px] text-primary-container bg-primary-fixed px-2 py-0.5 rounded">COMPLETED</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 leading-tight">Archiving the Ephemeral: Web 1.0 Preservation</h3>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-3">Examining the technical and ethical challenges of preserving early digital cultural artifacts within institutional archives.</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-primary">calendar_today</span>
+<span class="font-label-caps text-[11px] text-on-surface-variant">OCT 2023</span>
+</div>
+<button class="flex items-center gap-1 font-label-caps text-label-caps text-primary">
+                        VIEW BRIEF <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</article>
+<!-- Case Study Card 02 -->
+<article class="group relative bg-surface border-l-4 border-primary p-6 transition-all active:scale-[0.98]">
+<div class="flex justify-between items-start mb-4">
+<span class="font-headline-md text-headline-md text-outline-variant italic opacity-40">02</span>
+<span class="font-label-caps text-[10px] text-primary-container bg-primary-fixed px-2 py-0.5 rounded">IN REVIEW</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 leading-tight">Typography as Cultural Identity</h3>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-3">A comparative analysis of Vietnamese diacritics in modern digital typeface design and its impact on legibility.</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-primary">calendar_today</span>
+<span class="font-label-caps text-[11px] text-on-surface-variant">NOV 2023</span>
+</div>
+<button class="flex items-center gap-1 font-label-caps text-label-caps text-primary">
+                        VIEW BRIEF <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</article>
+<!-- Case Study Card 03 -->
+<article class="group relative bg-surface border-l-4 border-primary p-6 transition-all active:scale-[0.98]">
+<div class="flex justify-between items-start mb-4">
+<span class="font-headline-md text-headline-md text-outline-variant italic opacity-40">03</span>
+<span class="font-label-caps text-[10px] text-primary-container bg-primary-fixed px-2 py-0.5 rounded">COMPLETED</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 leading-tight">User Experience in Academic Portfolios</h3>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-3">Redesigning the editorial flow of student submissions to increase engagement among recruitment officers.</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-primary">calendar_today</span>
+<span class="font-label-caps text-[11px] text-on-surface-variant">DEC 2023</span>
+</div>
+<button class="flex items-center gap-1 font-label-caps text-label-caps text-primary">
+                        VIEW BRIEF <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</article>
+<!-- Case Study Card 04 (With Image) -->
+<article class="group relative bg-surface border-l-4 border-primary p-6 transition-all active:scale-[0.98]">
+<div class="mb-4 aspect-video overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover" data-alt="A sophisticated close-up of high-quality editorial book spreads with crimson red accents and elegant serif typography. The lighting is soft and natural, emphasizing the texture of heavy cream-colored paper. The atmosphere is intellectual, academic, and premium, consistent with a high-end design portfolio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYpxN2yHk7VxqBez1-MIefvrYFQNIz9LRruqXnFHYJQivPFN4Ao3NfMnSBDJQkjBNI8EA7b6P4KbBA-EcXJ9tmEPKMZIYh4tRfMtwsMHs4NSwWkn_6rsqCHRITcmZ5o-BFrXi8y2u0UAJJMiOT7VJH89Rl8pBn4ovMFZ8Tnw2XvLeFY0ZwdUSJxPQ1eWIJVQn95I129apdduah56mjt5rnj4HmbGPW-H5yAGvzG3ujFJg9_mytBkKXStSxLjhsVysswPtaE-ToPxuT"/>
+</div>
+<div class="flex justify-between items-start mb-4">
+<span class="font-headline-md text-headline-md text-outline-variant italic opacity-40">04</span>
+<span class="font-label-caps text-[10px] text-primary-container bg-primary-fixed px-2 py-0.5 rounded">NEW</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3 leading-tight">Visual Narrative in Red</h3>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-3">Synthesizing traditional floral symbolism with modern digital aesthetics through color theory and layout.</p>
+<div class="flex items-center justify-between mt-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-primary">calendar_today</span>
+<span class="font-label-caps text-[11px] text-on-surface-variant">JAN 2024</span>
+</div>
+<button class="flex items-center gap-1 font-label-caps text-label-caps text-primary">
+                        VIEW BRIEF <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</article>
+</div>
+<!-- Footer Pagination / Load More -->
+<div class="mt-16 flex justify-center">
+<button class="px-8 py-4 bg-primary text-on-primary font-label-caps text-label-caps rounded-full shadow-lg active:scale-95 transition-transform">
+                LOAD MORE ARCHIVES
+            </button>
+</div>
+</main>
+<!-- Bottom Navigation Shell (Mobile Mandatory) -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 bg-surface-bright/95 backdrop-blur-xl md:hidden">
+<div class="grid grid-cols-6 items-center h-20 px-2">
+<a class="flex flex-col items-center justify-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-caps text-[10px]">Overview</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">person_book</span>
+<span class="font-label-caps text-[10px]">Profile</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">map</span>
+<span class="font-label-caps text-[10px]">Map</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-primary font-bold" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">assignment</span>
+<span class="font-label-caps text-[10px]">Tasks</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">visibility</span>
+<span class="font-label-caps text-[10px]">Evidence</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">psychology</span>
+<span class="font-label-caps text-[10px]">Reflect</span>
+</a>
+</div>
+<div class="h-safe-area-inset-bottom bg-surface-bright"></div>
+</nav>
+<!-- Contextual FAB (Only on Assignments page) -->
+<button class="fixed bottom-24 right-6 w-14 h-14 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center z-40 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">add</span>
+</button>
+<script>
+        // Micro-interaction for cards
+        document.querySelectorAll('article').forEach(card => {
+            card.addEventListener('touchstart', () => {
+                card.style.backgroundColor = '#f6f3f2';
+            });
+            card.addEventListener('touchend', () => {
+                card.style.backgroundColor = '#fcf9f8';
+            });
+        });
+
+        // Simple scroll behavior for top bar
+        let lastScroll = 0;
+        const nav = document.querySelector('nav.fixed.top-0');
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            if (currentScroll > lastScroll && currentScroll > 100) {
+                nav.style.transform = 'translateY(-100%)';
+            } else {
+                nav.style.transform = 'translateY(0)';
+            }
+            lastScroll = currentScroll;
+            nav.style.transition = 'transform 0.3s ease';
+        });
+    </script>
+</body></html>

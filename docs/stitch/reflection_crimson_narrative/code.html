@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reflection | Đinh Thị Thu Hiền - Editorial Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Manrope:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed": "#1d1b16",
+                      "inverse-on-surface": "#f3f0ef",
+                      "error": "#ba1a1a",
+                      "on-surface": "#1c1b1b",
+                      "on-secondary": "#ffffff",
+                      "surface-bright": "#fcf9f8",
+                      "surface": "#fcf9f8",
+                      "on-secondary-container": "#67645d",
+                      "secondary": "#615e57",
+                      "outline-variant": "#ddc0bc",
+                      "outline": "#8a726e",
+                      "primary-fixed": "#ffdad5",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-fixed-dim": "#e6bcc1",
+                      "on-primary-fixed": "#410001",
+                      "surface-container-low": "#f6f3f2",
+                      "tertiary-container": "#7d5c60",
+                      "tertiary-fixed": "#ffd9dd",
+                      "on-error-container": "#93000a",
+                      "surface-tint": "#a13e33",
+                      "on-primary-container": "#ffdad5",
+                      "background": "#fcf9f8",
+                      "secondary-container": "#e7e2d9",
+                      "primary": "#892d23",
+                      "surface-dim": "#dcd9d9",
+                      "inverse-surface": "#313030",
+                      "tertiary": "#634449",
+                      "secondary-fixed-dim": "#cbc6bd",
+                      "inverse-primary": "#ffb4a9",
+                      "on-primary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "on-secondary-fixed-variant": "#494640",
+                      "secondary-fixed": "#e7e2d9",
+                      "on-surface-variant": "#56423f",
+                      "surface-container-high": "#eae7e7",
+                      "on-tertiary-container": "#ffd9dd",
+                      "surface-variant": "#e5e2e1",
+                      "primary-fixed-dim": "#ffb4a9",
+                      "on-primary-fixed-variant": "#81271e",
+                      "primary-container": "#a94438",
+                      "surface-container": "#f0eded",
+                      "on-background": "#1c1b1b",
+                      "on-tertiary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "on-tertiary-fixed": "#2c1419",
+                      "on-tertiary-fixed-variant": "#5d3f43",
+                      "surface-container-highest": "#e5e2e1"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-mobile": "20px",
+                      "gutter": "24px",
+                      "unit": "4px",
+                      "margin-desktop": "80px",
+                      "section-gap": "120px"
+              },
+              "fontFamily": {
+                      "label-caps": ["Manrope"],
+                      "body-md": ["Manrope"],
+                      "headline-md": ["EB Garamond"],
+                      "headline-lg-mobile": ["EB Garamond"],
+                      "headline-lg": ["EB Garamond"],
+                      "headline-display": ["EB Garamond"],
+                      "body-lg": ["Manrope"]
+              },
+              "fontSize": {
+                      "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                      "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                      "headline-display": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: #fcf9f8;
+            color: #1c1b1b;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .editorial-line {
+            height: 1px;
+            background: linear-gradient(to right, #892d23, transparent);
+        }
+        .backdrop-blur-md {
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed-variant">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="flex justify-between items-center w-full px-margin-desktop py-6 max-w-[1440px] mx-auto">
+<div class="font-headline-md text-headline-md font-medium text-primary dark:text-primary-fixed">
+                Đinh Thị Thu Hiền
+            </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">Overview</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">Profile</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">Learning Map</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">Assignments</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">Evidence</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">Rubric</a>
+<a class="text-primary dark:text-primary-fixed border-b-2 border-primary font-bold pb-1 font-label-caps text-label-caps" href="#">Reflection</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-caps text-label-caps hover:bg-primary-container transition-all active:scale-95">
+                Download Portfolio
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-32 max-w-[1440px] mx-auto px-margin-desktop">
+<!-- Hero Section -->
+<header class="mb-section-gap">
+<div class="grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-8">
+<span class="font-label-caps text-label-caps text-primary mb-4 block">PORTFOLIO CAPSTONE</span>
+<h1 class="font-headline-display text-headline-display text-primary mb-8 leading-tight">
+                        Reflection &amp; <br/>Final Thoughts
+                    </h1>
+<div class="editorial-line w-32 mb-8"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                        A retrospective look at the intellectual growth, technical milestones, and personal discoveries made during this academic journey. This portfolio serves as a living document of my evolution as a student and researcher.
+                    </p>
+</div>
+<div class="hidden md:block col-span-4 relative">
+<div class="absolute inset-0 bg-surface-container-high rounded-xl overflow-hidden grayscale hover:grayscale-0 transition-all duration-700">
+<img class="w-full h-full object-cover" data-alt="A sophisticated editorial portrait of a young Vietnamese female student with long dark hair, wearing a navy blue textured cardigan and a grey pleated skirt. She is posed elegantly in front of a lush floral backdrop of deep red and ivory flowers, creating a classic, academic, and premium aesthetic consistent with high-end literary journals. Soft, warm lighting enhances the calm and intellectual mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArOcKzRFnFwlRJ79JItHI1eBegZiLj0EcfbmYdcZd5CyJDj-5N2xSmIYCALU_13iuQeFnKgfN4RM4g0waPrF6akCRJ6AVXOiBpt5JQ5cjprN5eaH2ucNh6y3pJJbP0xX7lNGafTdaVvQUP7RPuyL0y9lkCP1b4TA25I256dSPFsXFDjGMH9qrCkJUO4NY_ZXXj7Puc2-HiTB6_3dlOry083c2GmkWbW5QLV_UAynhi2laaFtwoZD1bdEeIyyTiPtxSMBHgWRGiLTzW"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Knowledge & Skills (The Quote Card) -->
+<section class="mb-section-gap">
+<div class="bg-surface-container-low p-12 md:p-20 rounded-xl relative overflow-hidden">
+<span class="material-symbols-outlined absolute top-10 right-10 text-[120px] text-primary/5 select-none" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<div class="max-w-4xl relative z-10">
+<h2 class="font-headline-md text-headline-md text-primary mb-10 flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">psychology</span>
+                        Kiến thức &amp; Kỹ năng đã đạt được
+                    </h2>
+<div class="space-y-8 font-body-lg text-body-lg text-on-surface leading-relaxed italic border-l-4 border-primary/20 pl-8">
+<p>
+                            "Ban đầu em nghĩ portfolio chỉ là gom các bài đã làm rồi đưa lên một trang web. Nhưng khi bắt tay vào làm, em mới thấy nếu chỉ đưa file lên thì sản phẩm sẽ khá rời rạc và không thể hiện được quá trình học."
+                        </p>
+<p>
+                            "Qua học phần này, em học được cách tổ chức tài liệu rõ ràng hơn, biết đặt tên file dễ hiểu hơn và lưu trữ theo từng môn, từng bài. Em cũng hiểu hơn về cách tìm kiếm thông tin, đánh giá nguồn và sử dụng AI trong học tập. Trước đây em thường hỏi AI khá bản năng, nhưng sau bài về prompt, em nhận ra nếu đưa rõ bối cảnh, yêu cầu và định dạng mong muốn thì kết quả sẽ tốt hơn nhiều."
+                        </p>
+<p>
+                            "Việc làm portfolio bằng web cũng giúp em luyện thêm kỹ năng trình bày sản phẩm số: sắp xếp bố cục, chia nội dung, gắn link báo cáo và làm sao để người xem dễ theo dõi."
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Asymmetric Grid for Challenges and Plans -->
+<div class="grid grid-cols-12 gap-gutter mb-section-gap">
+<!-- Challenges Faced -->
+<div class="col-span-12 md:col-span-6 flex flex-col h-full">
+<div class="bg-surface border border-outline-variant/30 p-10 rounded-xl flex-grow hover:border-primary/40 transition-colors group">
+<div class="w-12 h-12 bg-primary-container/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined">warning</span>
+</div>
+<span class="font-label-caps text-label-caps text-secondary-fixed-variant mb-2 block">THỬ THÁCH</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-6">Khó khăn gặp phải</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">
+                        Khó nhất với em không phải là viết từng báo cáo, mà là gom tất cả cả lại thành một sản phẩm hoàn chỉnh. Khi đưa lên web, em phải chỉnh lại bố cục, màu sắc, phần minh chứng, bảng rubric và cả trang in PDF. Trong quá trình làm, em có dùng AI để tối ưu hóa cấu trúc dữ liệu, nhưng việc kiểm soát tính nguyên bản và độ chính xác của nội dung đòi hỏi sự tỉ mỉ rất cao.
+                    </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-1 bg-secondary-container text-on-secondary-fixed rounded-full text-[12px] font-bold">Data Curation</span>
+<span class="px-4 py-1 bg-secondary-container text-on-secondary-fixed rounded-full text-[12px] font-bold">UI/UX Design</span>
+<span class="px-4 py-1 bg-secondary-container text-on-secondary-fixed rounded-full text-[12px] font-bold">AI Integration</span>
+</div>
+</div>
+</div>
+<!-- Improvement Plan -->
+<div class="col-span-12 md:col-span-6 flex flex-col h-full">
+<div class="bg-surface border border-outline-variant/30 p-10 rounded-xl flex-grow hover:border-primary/40 transition-colors group">
+<div class="w-12 h-12 bg-primary-container/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<span class="font-label-caps text-label-caps text-secondary-fixed-variant mb-2 block">NEXT STEPS</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-6">Kế hoạch hoàn thiện</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                        Sau khi hoàn thành web, em sẽ kiểm tra lại toàn bộ link báo cáo PDF để chắc chắn các file mở được đúng bài. Với những bài không có sản phẩm riêng, em sẽ ghi rõ rằng sản phẩm đã được trình bày trong báo cáo, không tạo thêm những trang trống gây nhiễu cho người xem. Em cũng dự định cập nhật thêm phần "Chứng chỉ" để đa dạng hóa nguồn lực cá nhân.
+                    </p>
+<ul class="mt-8 space-y-3">
+<li class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span class="font-label-caps text-label-caps">Link Integrity Check</span>
+</li>
+<li class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span class="font-label-caps text-label-caps">Metadata Optimization</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Academic Integrity Commitment -->
+<section class="max-w-4xl mx-auto text-center border-t border-outline-variant/20 pt-20">
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Commitment to Academic Integrity</h2>
+<p class="font-body-md text-body-md text-on-surface-variant italic mb-12 max-w-2xl mx-auto">
+                "I hereby affirm that all work presented in this portfolio is my own, conducted with the highest standards of academic honesty and ethical research. All external resources and AI-assisted outputs have been properly cited and curated to reflect my personal understanding."
+            </p>
+<div class="flex flex-col items-center">
+<div class="font-headline-md text-headline-md italic text-primary border-b border-primary/40 pb-2 mb-2 min-w-[200px]">
+                    Đinh Thị Thu Hiền
+                </div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">Signature of the Student</span>
+<span class="text-[10px] text-outline mt-1 uppercase tracking-widest">Digital Verified • 2024</span>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-bright dark:bg-surface-dim border-t border-outline-variant/10 py-20">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop max-w-[1440px] mx-auto gap-8">
+<div class="font-label-caps text-label-caps text-primary">
+                HIEN'S PORTFOLIO
+            </div>
+<div class="text-secondary dark:text-secondary-fixed font-body-md text-body-md text-center md:text-left">
+                © 2024 Đinh Thị Thu Hiền. Editorial Academic Portfolio.
+            </div>
+<div class="flex gap-8">
+<a class="text-secondary-fixed-variant hover:text-primary transition-colors font-label-caps text-[12px]" href="#">Contact</a>
+<a class="text-secondary-fixed-variant hover:text-primary transition-colors font-label-caps text-[12px]" href="#">Privacy Policy</a>
+<a class="text-secondary-fixed-variant hover:text-primary transition-colors font-label-caps text-[12px]" href="#">Institutional Portal</a>
+</div>
+</div>
+</footer>
+<!-- Simple Hover Interaction Script -->
+<script>
+        document.querySelectorAll('a, button').forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                // Potential for lightweight micro-interactions
+            });
+        });
+    </script>
+</body></html>

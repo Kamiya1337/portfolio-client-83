@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rubric Assessment Matrix - Đinh Thị Thu Hiền</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-secondary-fixed": "#1d1b16",
+                "inverse-on-surface": "#f3f0ef",
+                "error": "#ba1a1a",
+                "on-surface": "#1c1b1b",
+                "on-secondary": "#ffffff",
+                "surface-bright": "#fcf9f8",
+                "surface": "#fcf9f8",
+                "on-secondary-container": "#67645d",
+                "secondary": "#615e57",
+                "outline-variant": "#ddc0bc",
+                "outline": "#8a726e",
+                "primary-fixed": "#ffdad5",
+                "surface-container-lowest": "#ffffff",
+                "tertiary-fixed-dim": "#e6bcc1",
+                "on-primary-fixed": "#410001",
+                "surface-container-low": "#f6f3f2",
+                "tertiary-container": "#7d5c60",
+                "tertiary-fixed": "#ffd9dd",
+                "on-error-container": "#93000a",
+                "surface-tint": "#a13e33",
+                "on-primary-container": "#ffdad5",
+                "background": "#fcf9f8",
+                "secondary-container": "#e7e2d9",
+                "primary": "#892d23",
+                "surface-dim": "#dcd9d9",
+                "inverse-surface": "#313030",
+                "tertiary": "#634449",
+                "secondary-fixed-dim": "#cbc6bd",
+                "inverse-primary": "#ffb4a9",
+                "on-primary": "#ffffff",
+                "error-container": "#ffdad6",
+                "on-secondary-fixed-variant": "#494640",
+                "secondary-fixed": "#e7e2d9",
+                "on-surface-variant": "#56423f",
+                "surface-container-high": "#eae7e7",
+                "on-tertiary-container": "#ffd9dd",
+                "surface-variant": "#e5e2e1",
+                "primary-fixed-dim": "#ffb4a9",
+                "on-primary-fixed-variant": "#81271e",
+                "primary-container": "#a94438",
+                "surface-container": "#f0eded",
+                "on-background": "#1c1b1b",
+                "on-tertiary": "#ffffff",
+                "on-error": "#ffffff",
+                "on-tertiary-fixed": "#2c1419",
+                "on-tertiary-fixed-variant": "#5d3f43",
+                "surface-container-highest": "#e5e2e1"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "spacing": {
+                "margin-mobile": "20px",
+                "gutter": "24px",
+                "unit": "4px",
+                "margin-desktop": "80px",
+                "section-gap": "120px"
+            },
+            "fontFamily": {
+                "label-caps": ["Manrope"],
+                "body-md": ["Manrope"],
+                "headline-md": ["EB Garamond"],
+                "headline-lg-mobile": ["EB Garamond"],
+                "headline-lg": ["EB Garamond"],
+                "headline-display": ["EB Garamond"],
+                "body-lg": ["Manrope"]
+            },
+            "fontSize": {
+                "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                "headline-md": ["28px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                "headline-lg": ["40px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                "headline-display": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+                "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .backdrop-glass {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hairline-b {
+            border-bottom: 1px solid rgba(169, 68, 56, 0.15);
+        }
+        .hairline-r {
+            border-right: 1px solid rgba(169, 68, 56, 0.1);
+        }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        .metric-card:hover .progress-bar {
+            width: 100% !important;
+            transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #a94438;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-[#F5EFE6] text-on-surface font-body-md selection:bg-primary-fixed selection:text-primary overflow-x-hidden">
+<!-- Top Navigation -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 px-margin-desktop py-6 transition-all duration-300">
+<div class="max-w-[1440px] mx-auto flex justify-between items-center">
+<span class="font-headline-md text-headline-md font-medium text-primary">Đinh Thị Thu Hiền</span>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Overview</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Profile</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Learning Map</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Assignments</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Evidence</a>
+<a class="text-primary border-b-2 border-primary font-bold pb-1 font-label-caps text-label-caps" href="#">Rubric</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-label-caps text-label-caps hover:bg-on-primary-fixed-variant transition-all transform active:scale-95">
+                Reflection
+            </button>
+</div>
+</nav>
+<!-- Side Navigation (Mobile Hidden) -->
+<aside class="hidden lg:flex flex-col h-screen w-80 fixed left-0 top-0 bg-surface-container-low border-r border-outline-variant/20 py-8 pl-6 z-40 mt-[88px]">
+<div class="flex items-center gap-4 mb-10 px-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-primary-container">
+<img class="w-full h-full object-cover" data-alt="A professional and elegant portrait of a young Vietnamese woman with dark hair, wearing a sophisticated navy blue jacket with golden buttons. The background features a lush, artistic arrangement of crimson and cream-colored floral displays, creating a high-end academic and editorial aesthetic with soft, natural lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADRhrUQ00Tlt-nlBfV3kTLu0JS8ga06pwFwOb2nulQl07si66IKNGJjcuSalJjCjtJMgEx03z-Qgpr7smPwokxm9O9dJtystBqIA48NEE5AogZeHjQPddviw-786nlTCCc9gxyh9LQJaFMcsoBcZ60Jvyd91tO9OL9rLkIFrrl1S33MHH4cTzflyakhijDmuNjoUg-dqfrHrVsnq3M4YSxkEO7JUKtnOT1Lf5hHfWfTHUHP_UxOm5ZXUjqJ0EqIpCxCxjQFOveimmj"/>
+</div>
+<div>
+<h3 class="font-headline-md text-[18px] text-primary">Hien's Portfolio</h3>
+<p class="font-label-caps text-[10px] text-on-surface-variant">Academic Redesign</p>
+</div>
+</div>
+<nav class="flex-1 flex flex-col gap-2">
+<a class="flex items-center gap-4 py-3 px-6 text-on-surface-variant hover:bg-primary-container/20 hover:text-primary transition-all rounded-full mr-4 group" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-caps">Overview</span>
+</a>
+<a class="flex items-center gap-4 py-3 px-6 text-on-surface-variant hover:bg-primary-container/20 hover:text-primary transition-all rounded-full mr-4" href="#">
+<span class="material-symbols-outlined">person_book</span>
+<span class="font-label-caps">Profile</span>
+</a>
+<a class="flex items-center gap-4 py-3 px-6 text-on-surface-variant hover:bg-primary-container/20 hover:text-primary transition-all rounded-full mr-4" href="#">
+<span class="material-symbols-outlined">map</span>
+<span class="font-label-caps">Learning Map</span>
+</a>
+<a class="flex items-center gap-4 py-3 px-6 text-on-surface-variant hover:bg-primary-container/20 hover:text-primary transition-all rounded-full mr-4" href="#">
+<span class="material-symbols-outlined">assignment</span>
+<span class="font-label-caps">Assignments</span>
+</a>
+<a class="flex items-center gap-4 py-3 px-6 text-on-surface-variant hover:bg-primary-container/20 hover:text-primary transition-all rounded-full mr-4" href="#">
+<span class="material-symbols-outlined">visibility</span>
+<span class="font-label-caps">Evidence</span>
+</a>
+<a class="flex items-center gap-4 py-3 px-6 bg-secondary-container/50 text-primary font-bold rounded-full mr-4" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">fact_check</span>
+<span class="font-label-caps">Rubric</span>
+</a>
+</nav>
+<div class="px-4 mt-auto">
+<button class="w-full py-4 border border-primary text-primary font-label-caps text-label-caps rounded-xl hover:bg-primary hover:text-white transition-all duration-300">
+                Download CV
+            </button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="lg:ml-80 pt-32 px-margin-mobile md:px-margin-desktop pb-20">
+<div class="max-w-[1200px] mx-auto">
+<!-- Hero Section -->
+<section class="mb-section-gap relative">
+<div class="editorial-grid">
+<div class="col-span-12 md:col-span-8 flex flex-col justify-center">
+<span class="font-label-caps text-primary mb-4 tracking-widest">EVALUATION FRAMEWORK</span>
+<h1 class="font-headline-display text-headline-display text-on-surface mb-6">Assessment Matrix</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                            A comprehensive evaluation of academic performance, technical proficiency, and professional development throughout the Redesign Academic Semester.
+                        </p>
+</div>
+<div class="col-span-12 md:col-span-4 mt-8 md:mt-0">
+<div class="bg-surface-container-highest p-8 rounded-xl border border-outline-variant/30 flex flex-col items-center justify-center text-center relative overflow-hidden group">
+
+<span class="font-headline-display text-[72px] text-primary leading-none mb-2">100%</span>
+<span class="font-label-caps text-on-surface-variant">PORTFOLIO READINESS</span>
+<div class="mt-6 w-full bg-outline-variant/20 h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-full progress-bar"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Metrics Bento Grid -->
+<section class="mb-section-gap">
+<h2 class="font-headline-md text-headline-md mb-12 border-b border-primary/10 pb-4 inline-block">Core Competencies</h2>
+<div class="editorial-grid">
+<!-- Criterion 1: Academic Rigor -->
+<div class="col-span-12 md:col-span-6 lg:col-span-4 bg-white p-8 border border-outline-variant/20 hover:border-primary/40 transition-all duration-500 metric-card group">
+<div class="flex justify-between items-start mb-12">
+<span class="text-primary font-headline-md italic">01.</span>
+<span class="bg-primary-fixed text-primary px-3 py-1 rounded-full font-label-caps text-[10px]">DISTINCTION</span>
+</div>
+<h3 class="font-headline-md text-2xl mb-4 group-hover:text-primary transition-colors">Academic Inquiry</h3>
+<p class="text-on-surface-variant font-body-md mb-8">Deep engagement with primary sources and synthesis of complex educational theories into practical design solutions.</p>
+<div class="space-y-4">
+<div class="flex justify-between font-label-caps text-[11px] text-secondary">
+<span>PROFICIENCY LEVEL</span>
+<span>98/100</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[98%]" style="transition: width 1.5s ease-out"></div>
+</div>
+</div>
+</div>
+<!-- Criterion 2: Digital Fluency -->
+<div class="col-span-12 md:col-span-6 lg:col-span-4 bg-white p-8 border border-outline-variant/20 hover:border-primary/40 transition-all duration-500 metric-card group">
+<div class="flex justify-between items-start mb-12">
+<span class="text-primary font-headline-md italic">02.</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant px-3 py-1 rounded-full font-label-caps text-[10px]">EXCELLENT</span>
+</div>
+<h3 class="font-headline-md text-2xl mb-4 group-hover:text-primary transition-colors">Digital Ecosystems</h3>
+<p class="text-on-surface-variant font-body-md mb-8">Mastery over digital tools, portfolio architecture, and integration of AI-assisted workflow optimizations.</p>
+<div class="space-y-4">
+<div class="flex justify-between font-label-caps text-[11px] text-secondary">
+<span>ADOPTION SCALE</span>
+<span>92/100</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[92%]" style="transition: width 1.5s ease-out"></div>
+</div>
+</div>
+</div>
+<!-- Criterion 3: Visual Literacy -->
+<div class="col-span-12 md:col-span-12 lg:col-span-4 bg-white p-8 border border-outline-variant/20 hover:border-primary/40 transition-all duration-500 metric-card group">
+<div class="flex justify-between items-start mb-12">
+<span class="text-primary font-headline-md italic">03.</span>
+<span class="bg-primary-fixed text-primary px-3 py-1 rounded-full font-label-caps text-[10px]">DISTINCTION</span>
+</div>
+<h3 class="font-headline-md text-2xl mb-4 group-hover:text-primary transition-colors">Aesthetic Curation</h3>
+<p class="text-on-surface-variant font-body-md mb-8">Implementation of high-end editorial layouts and maintenance of brand consistency across all artifacts.</p>
+<div class="space-y-4">
+<div class="flex justify-between font-label-caps text-[11px] text-secondary">
+<span>VISUAL FIDELITY</span>
+<span>100/100</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[100%]" style="transition: width 1.5s ease-out"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Detailed Rubric Matrix -->
+<section class="mb-section-gap">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<h2 class="font-headline-md text-headline-md">Performance Matrix</h2>
+<p class="text-on-surface-variant mt-2">Granular breakdown of evaluation indicators across all learning domains.</p>
+</div>
+<div class="flex gap-4">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-primary"></div>
+<span class="font-label-caps text-[10px]">Target Achieved</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-outline-variant"></div>
+<span class="font-label-caps text-[10px]">Verified</span>
+</div>
+</div>
+</div>
+<div class="overflow-x-auto custom-scrollbar">
+<table class="w-full border-collapse">
+<thead>
+<tr class="hairline-b text-left">
+<th class="pb-6 font-label-caps text-primary tracking-widest text-[11px] px-4">EVALUATION CRITERIA</th>
+<th class="pb-6 font-label-caps text-on-surface-variant tracking-widest text-[11px] px-4">LEVEL</th>
+<th class="pb-6 font-label-caps text-on-surface-variant tracking-widest text-[11px] px-4">EVIDENCE LINK</th>
+<th class="pb-6 font-label-caps text-on-surface-variant tracking-widest text-[11px] px-4 text-right">STATUS</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-8 px-4">
+<div class="font-headline-md text-lg">Information Synthesis</div>
+<p class="text-on-surface-variant text-sm mt-1">Ability to process diverse data points into cohesive narratives.</p>
+</td>
+<td class="py-8 px-4">
+<span class="font-label-caps text-[11px] text-primary">Mastery</span>
+</td>
+<td class="py-8 px-4">
+<a class="text-primary hover:underline font-label-caps text-[11px] flex items-center gap-2" href="#">
+                                        VIEW ARTIFACT <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</td>
+<td class="py-8 px-4 text-right">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-8 px-4">
+<div class="font-headline-md text-lg">Collaborative Design</div>
+<p class="text-on-surface-variant text-sm mt-1">Co-creation workflows and peer review management.</p>
+</td>
+<td class="py-8 px-4">
+<span class="font-label-caps text-[11px] text-secondary">Advanced</span>
+</td>
+<td class="py-8 px-4">
+<a class="text-primary hover:underline font-label-caps text-[11px] flex items-center gap-2" href="#">
+                                        VIEW ARTIFACT <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</td>
+<td class="py-8 px-4 text-right">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-8 px-4">
+<div class="font-headline-md text-lg">Ethical AI Integration</div>
+<p class="text-on-surface-variant text-sm mt-1">Responsible use of generative tools with proper attribution.</p>
+</td>
+<td class="py-8 px-4">
+<span class="font-label-caps text-[11px] text-primary">Mastery</span>
+</td>
+<td class="py-8 px-4">
+<a class="text-primary hover:underline font-label-caps text-[11px] flex items-center gap-2" href="#">
+                                        VIEW ARTIFACT <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</td>
+<td class="py-8 px-4 text-right">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="py-8 px-4">
+<div class="font-headline-md text-lg">Narrative Integrity</div>
+<p class="text-on-surface-variant text-sm mt-1">Consistency in tone and scholarly voice throughout the portfolio.</p>
+</td>
+<td class="py-8 px-4">
+<span class="font-label-caps text-[11px] text-primary">Mastery</span>
+</td>
+<td class="py-8 px-4">
+<a class="text-primary hover:underline font-label-caps text-[11px] flex items-center gap-2" href="#">
+                                        VIEW ARTIFACT <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</td>
+<td class="py-8 px-4 text-right">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Bottom CTA / Stats -->
+<section class="bg-primary py-16 px-12 rounded-3xl text-center relative overflow-hidden">
+
+<div class="relative z-10">
+<h2 class="font-headline-lg text-white mb-6">Ready for Final Submission?</h2>
+<p class="text-on-primary-container mb-10 max-w-xl mx-auto opacity-80">
+                        All assessment criteria have been verified and validated by the institutional review board. 
+                    </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-white text-primary px-8 py-4 rounded-full font-label-caps hover:bg-opacity-90 transition-all transform active:scale-95 shadow-xl">
+                            INITIATE REVIEW
+                        </button>
+<button class="border border-white/40 text-white px-8 py-4 rounded-full font-label-caps hover:bg-white/10 transition-all">
+                            EXPORT FULL MATRIX
+                        </button>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="lg:ml-80 bg-surface-bright border-t border-outline-variant/10 py-20 px-margin-mobile md:px-margin-desktop">
+<div class="max-w-[1440px] mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+<div class="text-center md:text-left">
+<span class="font-label-caps text-primary mb-2 block">EDITORIAL ACADEMIC PORTFOLIO</span>
+<p class="text-secondary-fixed-variant text-body-md">© 2024 Đinh Thị Thu Hiền. All rights reserved.</p>
+</div>
+<div class="flex gap-8 items-center">
+<a class="text-secondary-fixed-variant hover:text-primary transition-colors font-body-md" href="#">Contact</a>
+<a class="text-secondary-fixed-variant hover:text-primary transition-colors font-body-md" href="#">Privacy Policy</a>
+<a class="text-secondary-fixed-variant hover:text-primary transition-colors font-body-md" href="#">Institutional Portal</a>
+</div>
+<div class="flex gap-4">
+<div class="w-10 h-10 border border-outline-variant/30 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</div>
+<div class="w-10 h-10 border border-outline-variant/30 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined text-[20px]">download</span>
+</div>
+</div>
+</div>
+</footer>
+<!-- Micro-interaction Scripts -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Navbar shadow on scroll
+            const nav = document.querySelector('nav');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 20) {
+                    nav.classList.add('shadow-sm', 'bg-surface/95');
+                } else {
+                    nav.classList.remove('shadow-sm', 'bg-surface/95');
+                }
+            });
+
+            // Intersection Observer for progress bars
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const bars = entry.target.querySelectorAll('.progress-bar');
+                        bars.forEach(bar => {
+                            const width = bar.dataset.width || '100%';
+                            bar.style.width = width;
+                        });
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('section').forEach(section => observer.observe(section));
+        });
+    </script>
+</body></html>

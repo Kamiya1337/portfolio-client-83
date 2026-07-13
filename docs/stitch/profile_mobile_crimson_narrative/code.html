@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profile | Đinh Thị Thu Hiền</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#1d1b16",
+                    "inverse-on-surface": "#f3f0ef",
+                    "error": "#ba1a1a",
+                    "on-surface": "#1c1b1b",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#fcf9f8",
+                    "surface": "#fcf9f8",
+                    "on-secondary-container": "#67645d",
+                    "secondary": "#615e57",
+                    "outline-variant": "#ddc0bc",
+                    "outline": "#8a726e",
+                    "primary-fixed": "#ffdad5",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#e6bcc1",
+                    "on-primary-fixed": "#410001",
+                    "surface-container-low": "#f6f3f2",
+                    "tertiary-container": "#7d5c60",
+                    "tertiary-fixed": "#ffd9dd",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#a13e33",
+                    "on-primary-container": "#ffdad5",
+                    "background": "#fcf9f8",
+                    "secondary-container": "#e7e2d9",
+                    "primary": "#892d23",
+                    "surface-dim": "#dcd9d9",
+                    "inverse-surface": "#313030",
+                    "tertiary": "#634449",
+                    "secondary-fixed-dim": "#cbc6bd",
+                    "inverse-primary": "#ffb4a9",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#494640",
+                    "secondary-fixed": "#e7e2d9",
+                    "on-surface-variant": "#56423f",
+                    "surface-container-high": "#eae7e7",
+                    "on-tertiary-container": "#ffd9dd",
+                    "surface-variant": "#e5e2e1",
+                    "primary-fixed-dim": "#ffb4a9",
+                    "on-primary-fixed-variant": "#81271e",
+                    "primary-container": "#a94438",
+                    "surface-container": "#f0eded",
+                    "on-background": "#1c1b1b",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#2c1419",
+                    "on-tertiary-fixed-variant": "#5d3f43",
+                    "surface-container-highest": "#e5e2e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "unit": "4px",
+                    "margin-desktop": "80px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "headline-md": ["EB Garamond"],
+                    "headline-lg-mobile": ["EB Garamond"],
+                    "headline-lg": ["EB Garamond"],
+                    "headline-display": ["EB Garamond"],
+                    "body-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "headline-display": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #fcf9f8; /* Surface Bright / Cream */
+            color: #1c1b1b; /* On Surface */
+            -webkit-font-smoothing: antialiased;
+        }
+        .editorial-line {
+            height: 1px;
+            background-color: rgba(137, 45, 35, 0.15); /* Primary Crimson 15% */
+            width: 100%;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md">
+<!-- TopNavBar -->
+<nav class="bg-surface/80 backdrop-blur-md fixed top-0 left-0 right-0 z-50 border-b border-outline-variant/30 transition-all duration-300">
+<div class="flex justify-between items-center w-full px-margin-mobile py-4 max-w-[1440px] mx-auto md:px-margin-desktop md:py-6">
+<span class="font-headline-md text-headline-md font-medium text-primary">Đinh Thị Thu Hiền</span>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Overview</a>
+<a class="text-primary border-b-2 border-primary font-bold pb-1" href="#">Profile</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Learning Map</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Assignments</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Evidence</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Rubric</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-caps text-label-caps hover:bg-primary-container transition-all active:scale-95">
+                Reflection
+            </button>
+</div>
+</nav>
+<main class="pt-24 pb-32 max-w-[1440px] mx-auto min-h-screen">
+<!-- Hero Section -->
+<header class="px-margin-mobile md:px-margin-desktop mb-16">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-4 aspect-[4/5] rounded-xl overflow-hidden relative group">
+<img class="w-full h-full object-cover" data-alt="A professional and elegant portrait of a young woman with long dark hair, wearing a navy blue textured cardigan and a pleated grey skirt. She stands gracefully against a rich backdrop of cascading red roses and white cream flowers arranged in an editorial fashion against deep crimson velvet curtains. The lighting is soft and flattering, creating a premium high-end editorial aesthetic with warm tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuARJMfSL10dclJqjrj981v3-kQUBGQO5lR7VtedORIqjAa8GzA9lKkH8rR4uP6O7JmQQR7ApY1WYdgL4OwZiqZ1Xkyh8IAz3DKAuLmauAWOsCsEiFaq70CEHvkdFTEqfSeZct0-5izgXvrgFBxSjWP53_Vy0T6wgEZdchMkLkXbAKCmOsHzhE7i1yk3DFmvzWSEGrB1BYAqwRbP3_tuS6f-GYsRXmEPBY9cDqEjVzPufVWfy_KpeGmJX423z8COA8cEnSa7ElQrxfnP"/>
+<div class="absolute inset-0 ring-1 ring-inset ring-primary/10 rounded-xl"></div>
+</div>
+<div class="md:col-span-8 md:pl-12 mt-8 md:mt-0">
+<span class="font-label-caps text-label-caps text-primary mb-4 block">Academic Redesign Portfolio</span>
+<h1 class="font-headline-display text-headline-lg-mobile md:text-headline-display text-on-surface mb-6">
+                        Đinh Thị Thu Hiền
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed italic">
+                        "Bridging the gap between traditional academic rigor and contemporary digital expression through curated reflection and evidence-based learning."
+                    </p>
+<div class="mt-10 editorial-line"></div>
+</div>
+</div>
+</header>
+<!-- Profile Goals & Values (Mobile Version Priority) -->
+<section class="px-margin-mobile md:px-margin-desktop mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-4">
+<h2 class="font-headline-md text-headline-md text-primary mb-8 md:sticky md:top-32">Academic Goals &amp; Core Values</h2>
+</div>
+<div class="md:col-span-8 space-y-12">
+<!-- Goal 1 -->
+<div class="flex gap-6 group">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">school</span>
+</div>
+<div class="flex-grow pb-10 border-b border-outline-variant/30">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Pedagogical Excellence</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Developing a deep understanding of instructional design and curriculum development to create engaging, effective learning environments for diverse student populations.</p>
+</div>
+</div>
+<!-- Goal 2 -->
+<div class="flex gap-6 group">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">insights</span>
+</div>
+<div class="flex-grow pb-10 border-b border-outline-variant/30">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Critical Reflection</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Cultivating the habit of continuous self-assessment and ethical inquiry to improve professional practice and adapt to evolving educational landscapes.</p>
+</div>
+</div>
+<!-- Goal 3 -->
+<div class="flex gap-6 group">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+</div>
+<div class="flex-grow pb-10 border-b border-outline-variant/30">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Digital Storytelling</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Harnessing multimedia tools to narrate learning journeys, making complex academic achievements accessible and visually compelling for an editorial audience.</p>
+</div>
+</div>
+<!-- Goal 4 -->
+<div class="flex gap-6 group">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">diversity_3</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-3">Inclusive Leadership</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Advocating for educational equity and fostering collaborative spaces where every voice is valued and represented through thoughtful academic discourse.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Bento -->
+<section class="px-margin-mobile md:px-margin-desktop mb-section-gap">
+<h2 class="font-headline-md text-headline-md text-primary mb-10">Portfolio Milestones</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-gutter h-auto md:h-[600px]">
+<div class="md:col-span-2 md:row-span-2 bg-secondary-container/30 rounded-xl p-8 flex flex-col justify-between border border-outline-variant/20 hover:bg-secondary-container/50 transition-colors">
+<div>
+<span class="font-label-caps text-label-caps text-primary">Core Assignment</span>
+<h3 class="font-headline-lg text-headline-lg mt-4 mb-6">Learning Map Reconstruction</h3>
+</div>
+<div class="space-y-4">
+<p class="text-on-surface-variant">A comprehensive visual mapping of academic growth, identifying key inflection points in pedagogical understanding over the last academic year.</p>
+<a class="inline-flex items-center gap-2 text-primary font-bold group" href="#">
+                            View Case Study 
+                            <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-2 md:row-span-1 bg-surface-container-low rounded-xl p-8 flex items-center gap-8 border border-outline-variant/20">
+<div class="w-24 h-24 flex-shrink-0 bg-primary-fixed rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl text-primary">fact_check</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md">Rubric Alignment</h4>
+<p class="text-sm text-on-surface-variant mt-2">100% compliance with institutional redesign standards.</p>
+</div>
+</div>
+<div class="md:col-span-1 md:row-span-1 bg-primary text-on-primary rounded-xl p-8 flex flex-col justify-center text-center">
+<div class="text-4xl font-headline-display mb-2">15+</div>
+<div class="font-label-caps text-label-caps opacity-80">Evidence Pieces</div>
+</div>
+<div class="md:col-span-1 md:row-span-1 bg-surface-bright rounded-xl p-8 flex flex-col justify-center border border-primary/20 relative overflow-hidden group">
+<div class="absolute inset-0 bg-primary/5 translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>
+<div class="relative z-10">
+<span class="material-symbols-outlined text-primary mb-2">psychology</span>
+<div class="font-bold text-primary">Reflective Mindset</div>
+<div class="text-xs text-on-surface-variant mt-1">Updated Weekly</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-bright border-t border-outline-variant/10 py-20">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto gap-12 md:gap-0">
+<div class="text-center md:text-left">
+<span class="font-label-caps text-label-caps text-primary block mb-4">Đinh Thị Thu Hiền</span>
+<p class="text-secondary font-body-md text-body-md opacity-80">© 2024 Editorial Academic Portfolio. All rights reserved.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-8 items-center">
+<div class="flex gap-8">
+<a class="text-secondary-fixed-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Contact</a>
+<a class="text-secondary-fixed-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Privacy Policy</a>
+<a class="text-secondary-fixed-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Institutional Portal</a>
+</div>
+<button class="w-12 h-12 rounded-full border border-outline-variant/50 flex items-center justify-center text-secondary hover:border-primary hover:text-primary transition-all" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+<span class="material-symbols-outlined">expand_less</span>
+</button>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<div class="md:hidden fixed bottom-0 left-0 right-0 bg-surface/90 backdrop-blur-lg border-t border-outline-variant/20 z-50 px-margin-mobile pb-6 pt-3">
+<div class="flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-label-caps">Overview</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person_book</span>
+<span class="text-[10px] font-label-caps">Profile</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">map</span>
+<span class="text-[10px] font-label-caps">Map</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">visibility</span>
+<span class="text-[10px] font-label-caps">Evidence</span>
+</a>
+</div>
+</div>
+<script>
+        // Subtle scroll reveal effect
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section, header').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
+            observer.observe(el);
+        });
+    </script>
+</body></html>

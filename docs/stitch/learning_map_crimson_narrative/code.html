@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Learning Map | Đinh Thị Thu Hiền Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#1d1b16",
+                        "inverse-on-surface": "#f3f0ef",
+                        "error": "#ba1a1a",
+                        "on-surface": "#1c1b1b",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#fcf9f8",
+                        "surface": "#fcf9f8",
+                        "on-secondary-container": "#67645d",
+                        "secondary": "#615e57",
+                        "outline-variant": "#ddc0bc",
+                        "outline": "#8a726e",
+                        "primary-fixed": "#ffdad5",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#e6bcc1",
+                        "on-primary-fixed": "#410001",
+                        "surface-container-low": "#f6f3f2",
+                        "tertiary-container": "#7d5c60",
+                        "tertiary-fixed": "#ffd9dd",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#a13e33",
+                        "on-primary-container": "#ffdad5",
+                        "background": "#fcf9f8",
+                        "secondary-container": "#e7e2d9",
+                        "primary": "#892d23",
+                        "surface-dim": "#dcd9d9",
+                        "inverse-surface": "#313030",
+                        "tertiary": "#634449",
+                        "secondary-fixed-dim": "#cbc6bd",
+                        "inverse-primary": "#ffb4a9",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#494640",
+                        "secondary-fixed": "#e7e2d9",
+                        "on-surface-variant": "#56423f",
+                        "surface-container-high": "#eae7e7",
+                        "on-tertiary-container": "#ffd9dd",
+                        "surface-variant": "#e5e2e1",
+                        "primary-fixed-dim": "#ffb4a9",
+                        "on-primary-fixed-variant": "#81271e",
+                        "primary-container": "#a94438",
+                        "surface-container": "#f0eded",
+                        "on-background": "#1c1b1b",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#2c1419",
+                        "on-tertiary-fixed-variant": "#5d3f43",
+                        "surface-container-highest": "#e5e2e1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "unit": "4px",
+                        "margin-desktop": "80px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "headline-md": ["EB Garamond"],
+                        "headline-lg-mobile": ["EB Garamond"],
+                        "headline-lg": ["EB Garamond"],
+                        "headline-display": ["EB Garamond"],
+                        "body-lg": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "headline-display": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #fcf9f8;
+            color: #1c1b1b;
+            scroll-behavior: smooth;
+        }
+        .editorial-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md antialiased overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-surface/80 glass-nav border-b border-outline-variant/30 flex justify-between items-center w-full px-margin-desktop py-6 max-w-[1440px] mx-auto">
+<div class="font-headline-md text-headline-md font-medium text-primary">Đinh Thị Thu Hiền</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">Overview</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">Profile</a>
+<a class="text-primary border-b-2 border-primary font-bold pb-1 font-label-caps text-label-caps" href="#">Learning Map</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">Assignments</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">Evidence</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">Rubric</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-caps text-label-caps hover:bg-primary-container transition-all active:opacity-80">
+            Reflection
+        </button>
+</nav>
+<main class="mt-[100px]">
+<!-- Hero Section -->
+<section class="max-w-[1440px] mx-auto px-margin-desktop pt-20 pb-32">
+<div class="editorial-grid">
+<div class="col-span-12 md:col-span-8">
+<span class="font-label-caps text-label-caps text-primary mb-4 block">LEARNING INDEX</span>
+<h1 class="font-headline-display text-headline-display mb-8">Bản đồ học tập</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                        An intellectual architectural journey documenting the acquisition of digital competencies. This map serves as the strategic blueprint for academic redesign and professional development within the Chinese Language Portfolio.
+                    </p>
+</div>
+<div class="hidden md:flex md:col-span-4 items-end justify-end">
+<div class="text-right border-l border-outline-variant/30 pl-8 py-4">
+<p class="font-label-caps text-label-caps text-secondary-fixed-variant mb-2">PROGRESSION</p>
+<p class="font-headline-md text-headline-md text-primary italic font-serif">Seven core competencies for high-level academic performance.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Module Grid -->
+<section class="bg-surface-container-low py-32">
+<div class="max-w-[1440px] mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Module 01 -->
+<div class="bg-surface p-8 border border-outline-variant/20 rounded-xl card-hover relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[120px]">folder_open</span>
+</div>
+<div class="flex justify-between items-start mb-12">
+<span class="font-headline-md text-headline-md text-primary">01</span>
+<div class="bg-accent/10 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">dashboard_customize</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Quản lý dữ liệu</h3>
+<p class="text-on-surface-variant mb-8 font-body-md text-body-md">Advanced digital organization of computational files, hierarchical directories, and structured archives for academic longevity.</p>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Máy tính, tệp và thư mục</span>
+</div>
+</div>
+<!-- Module 02 -->
+<div class="bg-surface p-8 border border-outline-variant/20 rounded-xl card-hover relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[120px]">search</span>
+</div>
+<div class="flex justify-between items-start mb-12">
+<span class="font-headline-md text-headline-md text-primary">02</span>
+<div class="bg-accent/10 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">manage_search</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Khai thác thông tin</h3>
+<p class="text-on-surface-variant mb-8 font-body-md text-body-md">Strategic information retrieval and critical evaluation of digital datasets within complex knowledge ecosystems.</p>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Tìm kiếm &amp; đánh giá dữ liệu</span>
+</div>
+</div>
+<!-- Module 03 -->
+<div class="bg-surface p-8 border border-outline-variant/20 rounded-xl card-hover relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[120px]">psychology</span>
+</div>
+<div class="flex justify-between items-start mb-12">
+<span class="font-headline-md text-headline-md text-primary">03</span>
+<div class="bg-accent/10 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">bolt</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Tư duy AI</h3>
+<p class="text-on-surface-variant mb-8 font-body-md text-body-md">Mastering the symbiosis between human cognition and generative artificial intelligence through precise prompt engineering.</p>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Prompt engineering hiệu quả</span>
+</div>
+</div>
+<!-- Module 04 -->
+<div class="bg-surface p-8 border border-outline-variant/20 rounded-xl card-hover relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[120px]">groups</span>
+</div>
+<div class="flex justify-between items-start mb-12">
+<span class="font-headline-md text-headline-md text-primary">04</span>
+<div class="bg-accent/10 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">hub</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Hợp tác trực tuyến</h3>
+<p class="text-on-surface-variant mb-8 font-body-md text-body-md">Fostering synergistic workflows in high-speed digital environments through cloud-based collaborative tools and platforms.</p>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Làm việc nhóm môi trường số</span>
+</div>
+</div>
+<!-- Module 05 -->
+<div class="bg-surface p-8 border border-outline-variant/20 rounded-xl card-hover relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[120px]">edit_note</span>
+</div>
+<div class="flex justify-between items-start mb-12">
+<span class="font-headline-md text-headline-md text-primary">05</span>
+<div class="bg-accent/10 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Sáng tạo nội dung</h3>
+<p class="text-on-surface-variant mb-8 font-body-md text-body-md">Generating sophisticated digital artifacts using AI-augmented creative methodologies and editorial design principles.</p>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Tạo sản phẩm số với AI</span>
+</div>
+</div>
+<!-- Module 06 -->
+<div class="bg-surface p-8 border border-outline-variant/20 rounded-xl card-hover relative group overflow-hidden">
+<div class="absolute -right-4 -top-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-[120px]">verified_user</span>
+</div>
+<div class="flex justify-between items-start mb-12">
+<span class="font-headline-md text-headline-md text-primary">06</span>
+<div class="bg-accent/10 p-2 rounded-full">
+<span class="material-symbols-outlined text-primary">verified</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Liêm chính học thuật</h3>
+<p class="text-on-surface-variant mb-8 font-body-md text-body-md">Ethical navigation of intellectual property and digital citizenship within the framework of responsible innovation.</p>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">An toàn số &amp; AI trách nhiệm</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Profile Section Showcase -->
+<section class="max-w-[1440px] mx-auto px-margin-desktop py-section-gap">
+<div class="editorial-grid items-center">
+<div class="col-span-12 md:col-span-5 order-2 md:order-1">
+<span class="font-label-caps text-label-caps text-primary mb-4 block">DIGITAL LEARNING PROFILE</span>
+<h2 class="font-headline-lg text-headline-lg mb-8">Hồ sơ học tập</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 leading-relaxed">
+                        The comprehensive archive of personal academic growth, capturing the intersection of Chinese linguistics and modern computational technology. This section serves as a living document of intellectual evolution.
+                    </p>
+<a class="inline-flex items-center gap-4 group" href="#">
+<span class="bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">arrow_forward</span>
+</span>
+<span class="font-label-caps text-label-caps text-on-surface border-b border-primary/20 group-hover:border-primary transition-all">VIEW FULL PROFILE</span>
+</a>
+</div>
+<div class="col-span-12 md:col-span-7 order-1 md:order-2 mb-16 md:mb-0">
+<div class="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="A cinematic portrait of an elegant young Asian woman with dark hair, wearing a stylish navy blue textured jacket and a grey pleated skirt. She is standing gracefully in front of a luxurious, editorial floral backdrop composed of deep red and soft cream-colored flowers. The lighting is soft and flattering, emphasizing a premium, sophisticated atmosphere. The overall aesthetic is high-end editorial, combining academic rigor with a refined fashion sensibility, dominated by primary crimson and cream tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB2Hl70Giya5--nsRmU1cUTagZ86CcGOdDc4M6sNToWCV0ebS_Whkk449nMYrDyNaUkPHTFYyOHiTVtxbkjviTSGgAL0FH1xTJ1PbVXH7qyJdbNZjbNJiXLe4W6owkW1LD0z7QAA3dGwox8UUCkK8vjI_WfmNB34BwY9hPZxzvYP_ir6DFBqH9FsYF4fsn_XMgQeutWiJHvx9JTPsxd1zcSxdm7tKW5faViMNUW-2A2BLkN6Mokq0YA8bkUzhYrLgxGXyzCYwbLtAt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-bright border-t border-outline-variant/10 py-20 px-margin-desktop">
+<div class="max-w-[1440px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-left">
+<div class="font-label-caps text-label-caps text-primary mb-2">ĐINH THỊ THU HIỀN</div>
+<p class="font-body-md text-body-md text-secondary-fixed-variant">© 2024 Editorial Academic Portfolio.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-secondary-fixed-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Contact</a>
+<a class="text-secondary-fixed-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Privacy Policy</a>
+<a class="text-secondary-fixed-variant hover:text-primary transition-colors font-label-caps text-label-caps" href="#">Institutional Portal</a>
+</div>
+</div>
+</footer>
+</main>
+<!-- Side Floating Contact (Micro-interaction example) -->
+<div class="fixed right-8 bottom-8 z-[60] opacity-0 transition-opacity duration-500 pointer-events-none md:pointer-events-auto" id="scrollIndicator">
+<button class="bg-surface border border-outline-variant/30 text-primary w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:bg-primary hover:text-on-primary transition-all" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+<span class="material-symbols-outlined">expand_less</span>
+</button>
+</div>
+<script>
+        // Scroll interaction for top nav and scroll button
+        window.onscroll = function() {
+            const nav = document.querySelector('nav');
+            const scrollBtn = document.getElementById('scrollIndicator');
+            
+            if (window.pageYOffset > 50) {
+                nav.classList.add('shadow-sm');
+            } else {
+                nav.classList.remove('shadow-sm');
+            }
+
+            if (window.pageYOffset > 500) {
+                scrollBtn.classList.remove('opacity-0');
+                scrollBtn.classList.add('opacity-100');
+            } else {
+                scrollBtn.classList.remove('opacity-100');
+                scrollBtn.classList.add('opacity-0');
+            }
+        };
+
+        // Subtle animation for cards on hover
+        document.querySelectorAll('.card-hover').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = (y - centerY) / 20;
+                const rotateY = (centerX - x) / 20;
+                
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) translateY(0px)`;
+            });
+        });
+    </script>
+</body></html>

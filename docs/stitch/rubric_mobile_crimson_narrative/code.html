@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rubric - Đinh Thị Thu Hiền Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#1d1b16",
+                    "inverse-on-surface": "#f3f0ef",
+                    "error": "#ba1a1a",
+                    "on-surface": "#1c1b1b",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#fcf9f8",
+                    "surface": "#fcf9f8",
+                    "on-secondary-container": "#67645d",
+                    "secondary": "#615e57",
+                    "outline-variant": "#ddc0bc",
+                    "outline": "#8a726e",
+                    "primary-fixed": "#ffdad5",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#e6bcc1",
+                    "on-primary-fixed": "#410001",
+                    "surface-container-low": "#f6f3f2",
+                    "tertiary-container": "#7d5c60",
+                    "tertiary-fixed": "#ffd9dd",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#a13e33",
+                    "on-primary-container": "#ffdad5",
+                    "background": "#fcf9f8",
+                    "secondary-container": "#e7e2d9",
+                    "primary": "#892d23",
+                    "surface-dim": "#dcd9d9",
+                    "inverse-surface": "#313030",
+                    "tertiary": "#634449",
+                    "secondary-fixed-dim": "#cbc6bd",
+                    "inverse-primary": "#ffb4a9",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#494640",
+                    "secondary-fixed": "#e7e2d9",
+                    "on-surface-variant": "#56423f",
+                    "surface-container-high": "#eae7e7",
+                    "on-tertiary-container": "#ffd9dd",
+                    "surface-variant": "#e5e2e1",
+                    "primary-fixed-dim": "#ffb4a9",
+                    "on-primary-fixed-variant": "#81271e",
+                    "primary-container": "#a94438",
+                    "surface-container": "#f0eded",
+                    "on-background": "#1c1b1b",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-tertiary-fixed": "#2c1419",
+                    "on-tertiary-fixed-variant": "#5d3f43",
+                    "surface-container-highest": "#e5e2e1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "unit": "4px",
+                    "margin-desktop": "80px",
+                    "section-gap": "120px"
+            },
+            "fontFamily": {
+                    "label-caps": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "headline-md": ["EB Garamond"],
+                    "headline-lg-mobile": ["EB Garamond"],
+                    "headline-lg": ["EB Garamond"],
+                    "headline-display": ["EB Garamond"],
+                    "body-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "headline-display": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scrolling-content {
+            padding-bottom: 100px; /* Space for mobile nav */
+        }
+        .hairline-border {
+            border-bottom: 1px solid rgba(137, 45, 35, 0.15);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #892d23;
+            border-radius: 10px;
+        }
+        @keyframes gauge-fill {
+            from { stroke-dashoffset: 283; }
+            to { stroke-dashoffset: 0; }
+        }
+        .animate-gauge {
+            stroke-dasharray: 283;
+            animation: gauge-fill 1.5s ease-out forwards;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface selection:bg-primary-fixed selection:text-primary min-h-screen flex flex-col font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar (Mobile Focused) -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 flex justify-between items-center px-margin-mobile py-4">
+<h1 class="font-headline-md text-headline-md font-medium text-primary">Rubric</h1>
+<div class="flex items-center gap-4">
+<button class="text-primary p-1">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</nav>
+<main class="flex-grow pt-20 scrolling-content px-margin-mobile">
+<!-- Readiness Gauge Section -->
+<section class="mb-10 text-center flex flex-col items-center">
+<div class="relative w-48 h-48 mb-6">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<!-- Background Circle -->
+<circle class="text-secondary-container" cx="50" cy="50" fill="transparent" r="45" stroke="currentColor" stroke-width="6"></circle>
+<!-- Progress Circle -->
+<circle class="text-primary animate-gauge" cx="50" cy="50" fill="transparent" r="45" stroke="currentColor" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-headline-display text-[48px] text-primary">100%</span>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">Readiness</span>
+</div>
+</div>
+<p class="font-body-md text-on-surface-variant max-w-xs mx-auto">
+                All academic competencies have been fully demonstrated through the presented evidence.
+            </p>
+</section>
+<!-- Criteria List -->
+<section class="space-y-6">
+<h2 class="font-label-caps text-label-caps text-secondary border-b border-outline-variant/30 pb-2 mb-4">EVALUATION CRITERIA</h2>
+<!-- Criterion 1 -->
+<div class="bg-surface-container-low rounded-xl p-5 border border-outline-variant/10">
+<div class="flex justify-between items-start mb-3">
+<div class="flex-1">
+<span class="font-label-caps text-[10px] text-primary mb-1 block">CRITERION 01</span>
+<h3 class="font-headline-md text-[20px] text-on-surface">Conceptual Rigor</h3>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<p class="font-body-md text-on-surface-variant text-sm mb-4">Ability to integrate complex theoretical frameworks with practical application in redesign workflows.</p>
+<div class="w-full bg-secondary-container h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-full"></div>
+</div>
+<div class="flex justify-between mt-2">
+<span class="text-[10px] font-label-caps text-secondary">EXCEEDS</span>
+<span class="text-[10px] font-label-caps text-primary">4.0 / 4.0</span>
+</div>
+</div>
+<!-- Criterion 2 -->
+<div class="bg-surface-container-low rounded-xl p-5 border border-outline-variant/10">
+<div class="flex justify-between items-start mb-3">
+<div class="flex-1">
+<span class="font-label-caps text-[10px] text-primary mb-1 block">CRITERION 02</span>
+<h3 class="font-headline-md text-[20px] text-on-surface">Visual Poetics</h3>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<p class="font-body-md text-on-surface-variant text-sm mb-4">Mastery over high-end editorial aesthetics, focusing on typography, whitespace, and tonal balance.</p>
+<div class="w-full bg-secondary-container h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-full"></div>
+</div>
+<div class="flex justify-between mt-2">
+<span class="text-[10px] font-label-caps text-secondary">EXCEEDS</span>
+<span class="text-[10px] font-label-caps text-primary">4.0 / 4.0</span>
+</div>
+</div>
+<!-- Criterion 3 -->
+<div class="bg-surface-container-low rounded-xl p-5 border border-outline-variant/10">
+<div class="flex justify-between items-start mb-3">
+<div class="flex-1">
+<span class="font-label-caps text-[10px] text-primary mb-1 block">CRITERION 03</span>
+<h3 class="font-headline-md text-[20px] text-on-surface">Ethical Inquiry</h3>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<p class="font-body-md text-on-surface-variant text-sm mb-4">Demonstrated awareness of the social impact of academic redesigns and inclusive design principles.</p>
+<div class="w-full bg-secondary-container h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-full"></div>
+</div>
+<div class="flex justify-between mt-2">
+<span class="text-[10px] font-label-caps text-secondary">EXCEEDS</span>
+<span class="text-[10px] font-label-caps text-primary">4.0 / 4.0</span>
+</div>
+</div>
+<!-- Criterion 4 -->
+<div class="bg-surface-container-low rounded-xl p-5 border border-outline-variant/10">
+<div class="flex justify-between items-start mb-3">
+<div class="flex-1">
+<span class="font-label-caps text-[10px] text-primary mb-1 block">CRITERION 04</span>
+<h3 class="font-headline-md text-[20px] text-on-surface">Technical Precision</h3>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<p class="font-body-md text-on-surface-variant text-sm mb-4">Excellence in the execution of technical assets, code integrity, and performance optimization.</p>
+<div class="w-full bg-secondary-container h-1 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-full"></div>
+</div>
+<div class="flex justify-between mt-2">
+<span class="text-[10px] font-label-caps text-secondary">EXCEEDS</span>
+<span class="text-[10px] font-label-caps text-primary">4.0 / 4.0</span>
+</div>
+</div>
+</section>
+<!-- Additional Note -->
+<div class="mt-12 mb-8 bg-primary/5 p-6 rounded-lg border-l-2 border-primary">
+<h4 class="font-label-caps text-primary mb-2">FEEDBACK SUMMARY</h4>
+<p class="font-body-md text-sm text-on-surface-variant italic leading-relaxed">
+                "The candidate exhibits an extraordinary synthesis of editorial design and academic rigor. The 100% readiness reflects a portfolio that is not just complete, but exemplary in its field."
+            </p>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Mobile) -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 bg-surface-container-low/95 backdrop-blur-xl md:hidden shadow-[0_-4px_16px_rgba(0,0,0,0.05)] h-20 flex items-center justify-around px-2">
+<!-- Overview -->
+<div class="flex flex-col items-center justify-center transition-all duration-300 text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-[24px]" data-icon="dashboard">dashboard</span>
+<span class="font-label-caps text-[10px] mt-1">Overview</span>
+</div>
+<!-- Learning Map -->
+<div class="flex flex-col items-center justify-center transition-all duration-300 text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-[24px]" data-icon="map">map</span>
+<span class="font-label-caps text-[10px] mt-1">Map</span>
+</div>
+<!-- Rubric (Active State) -->
+<div class="flex flex-col items-center justify-center bg-primary-container/20 text-primary py-2 px-4 rounded-full">
+<span class="material-symbols-outlined text-[24px]" data-icon="fact_check" style="font-variation-settings: 'FILL' 1;">fact_check</span>
+<span class="font-label-caps text-[10px] mt-1 font-bold">Rubric</span>
+</div>
+<!-- Evidence -->
+<div class="flex flex-col items-center justify-center transition-all duration-300 text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-[24px]" data-icon="visibility">visibility</span>
+<span class="font-label-caps text-[10px] mt-1">Evidence</span>
+</div>
+<!-- Profile -->
+<div class="flex flex-col items-center justify-center transition-all duration-300 text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined text-[24px]" data-icon="person_book">person_book</span>
+<span class="font-label-caps text-[10px] mt-1">Profile</span>
+</div>
+</nav>
+<!-- Decorative Corner Element -->
+<div class="fixed bottom-24 right-6 pointer-events-none opacity-20">
+<div class="w-16 h-16 border-r-2 border-b-2 border-primary"></div>
+</div>
+</body></html>
