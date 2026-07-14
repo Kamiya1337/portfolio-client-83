@@ -7,7 +7,8 @@ export const portfolioData = {
     major: "Ngôn Ngữ, Văn hóa Việt Nam và Đông Nam Á",
     university: "Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU)",
     bio: "Portfolio học tập ghi lại quá trình ứng dụng công nghệ số và AI trong việc tổ chức tài liệu, tìm kiếm thông tin, trình bày sản phẩm học thuật và khám phá văn hóa Việt Nam.",
-    skills: ["Vietnamese Language", "Vietnamese Culture", "Digital Literacy", "AI-assisted Learning", "Academic Research", "Intercultural Communication"]
+    skills: ["Vietnamese Language", "Vietnamese Culture", "Digital Literacy", "AI-assisted Learning", "Academic Research", "Intercultural Communication"],
+    about: "Mình là sinh viên ngành Ngôn ngữ với niềm yêu thích dành cho ngôn ngữ, văn học và văn hóa. Trong quá trình học tập, mình đã rèn luyện khả năng sử dụng ngôn ngữ, kỹ năng viết và giao tiếp, đồng thời luôn chú trọng đến sự cẩn thận và chỉn chu trong công việc. Với tinh thần trách nhiệm cao, khả năng học hỏi và gu thẩm mỹ tốt, mình không ngừng trau dồi kiến thức chuyên môn, cập nhật các công cụ công nghệ số và trí tuệ nhân tạo để hỗ trợ học tập cũng như nâng cao hiệu quả công việc. Mình mong muốn tiếp tục phát triển bản thân và tích lũy kinh nghiệm để chuẩn bị cho môi trường làm việc chuyên nghiệp trong tương lai."
   },
   overview: [
     { id: 1, title: "Quản lý dữ liệu", desc: "Máy tính, tệp và thư mục", icon: FolderTree },

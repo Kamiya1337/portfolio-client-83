@@ -1,5 +1,5 @@
 import { portfolioData } from '../data/portfolioData';
-import { ArrowRight, Bot, CheckCircle2, FileText, Globe2, Languages, Quote, Sparkles } from 'lucide-react';
+import { ArrowRight, Bot, CheckCircle2, FileText, Globe2, Heart, Languages, Quote, Sparkles } from 'lucide-react';
 import avatarImage from '../../docs/avatar.png';
 import avatarImage1 from '../../docs/avatar1.jpg';
 import avatarImage3 from '../../docs/avatar3.jpg';
@@ -138,6 +138,20 @@ export default function HomeTab() {
             <p className="mt-6 max-w-2xl text-base leading-8 text-academic-muted md:text-lg">
               Portfolio phản ánh cách kiến thức ngôn ngữ, năng lực số và tư duy học thuật được kết nối thành một quá trình học tập có hệ thống.
             </p>
+            <div className="mt-8 rounded-2xl border border-academic-deep-rose/10 bg-white/40 p-6 backdrop-blur-xl md:p-8 relative overflow-hidden">
+              <div className="absolute right-4 top-4 text-academic-deep-rose/10" aria-hidden="true">
+                <Heart size={48} strokeWidth={1.5} />
+              </div>
+              <div className="flex items-center gap-2.5 mb-4">
+                <span className="flex h-7 w-7 items-center justify-center rounded-full bg-academic-deep-rose/10 text-academic-deep-rose">
+                  <Heart size={14} />
+                </span>
+                <span className="section-kicker text-academic-deep-rose">Giới thiệu & Sở thích</span>
+              </div>
+              <p className="text-base leading-8 text-academic-muted font-normal">
+                {student.about}
+              </p>
+            </div>
           </div>
           <figure className="media-frame col-span-12 rounded-lg md:col-span-5">
             <div className="relative z-10 overflow-hidden rounded-lg border border-academic-deep-rose/15 bg-academic-ivory">
